@@ -1,0 +1,5 @@
+[![make.fun · u-pangg7-the-best-meal-you-ever-had-a3ac0f85](https://make.fun/badge/u-pangg7-the-best-meal-you-ever-had-a3ac0f85.svg)](https://make.fun/bounty/u-pangg7-the-best-meal-you-ever-had-a3ac0f85?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-meal-you-ever-had-a3ac0f85)
+[![rank](https://make.fun/badge/u-pangg7-the-best-meal-you-ever-had-a3ac0f85/tanakatsu33/makefun-bestmeal/rank.svg)](https://make.fun/bounty/u-pangg7-the-best-meal-you-ever-had-a3ac0f85/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-meal-you-ever-had-a3ac0f85)
+[![reward](https://make.fun/badge/u-pangg7-the-best-meal-you-ever-had-a3ac0f85/tanakatsu33/makefun-bestmeal/reward.svg)](https://make.fun/bounty/u-pangg7-the-best-meal-you-ever-had-a3ac0f85?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-meal-you-ever-had-a3ac0f85)
+
+A one-sentence entry for the make.fun "The Best Meal You Ever Had" bounty: a grandmother's last bowl of miso soup on a snowbound night. Running `node main.ts` writes the sentence to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
